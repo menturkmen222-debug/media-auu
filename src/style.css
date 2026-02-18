@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* MS Paint Canvas Feel */
+body {
+  background: #C0C0C0;
+  image-rendering: pixelated;
+}

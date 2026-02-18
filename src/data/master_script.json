@@ -1,0 +1,1089 @@
+[
+    {
+        "id": "scene_01",
+        "timestamp": "00:00",
+        "startFrame": 0,
+        "endFrame": 150,
+        "dialogue_en": "So... my best friend just kicked me out of a plane. At 30,000 feet. For a cat. I wish I was joking.",
+        "dialogue_uz": "Xullas... eng yaqin do'stim meni samolyotdan itarib yubordi. 30,000 fut balandlikda. Mushuk uchun. Hazillashayotganimni xohlardim.",
+        "visual_instruction": "Black screen fades in. Stickman sitting peacefully in a plane seat. A cat is next to him. Friend stickman behind.",
+        "image_type": "SVG",
+        "action": "IDLE",
+        "camera": "WIDE",
+        "sfx": "plane_ambient",
+        "keywords": [
+            {
+                "text": "30,000 FT",
+                "atFrame": 60,
+                "color": "red"
+            },
+            {
+                "text": "FOR A CAT.",
+                "atFrame": 110,
+                "color": "yellow"
+            }
+        ],
+        "hud_stats": {
+            "hp": 100,
+            "speed_mph": 0,
+            "altitude_ft": 30000
+        }
+    },
+    {
+        "id": "scene_02",
+        "timestamp": "00:05",
+        "startFrame": 150,
+        "endFrame": 330,
+        "dialogue_en": "Let me explain. This dude — my DAY ONE — looked me dead in the eyes and said 'bro the cat stays, you don't.' EMOTIONAL DAMAGE.",
+        "dialogue_uz": "Tushuntiraman. Bu yigit — birinchi kundan beri do'stim — ko'zlarimga tik qarab dedi: 'bro, mushuk qoladi, sen yo'q.' RUHIY ZARAR.",
+        "visual_instruction": "Flashback: Friend stickman pointing at door. Cat sitting smugly. Main stickman shocked face.",
+        "image_type": "SVG",
+        "action": "PANIC",
+        "camera": "CLOSEUP",
+        "keywords": [
+            {
+                "text": "EMOTIONAL DAMAGE",
+                "atFrame": 130,
+                "color": "red"
+            }
+        ],
+        "hud_stats": {
+            "hp": 100,
+            "speed_mph": 0,
+            "altitude_ft": 30000
+        }
+    },
+    {
+        "id": "scene_03",
+        "timestamp": "00:11",
+        "startFrame": 330,
+        "endFrame": 510,
+        "dialogue_en": "And before I could say 'bro what?'... I'm falling. Like actually falling. No parachute. No plot armor. Just vibes and gravity.",
+        "dialogue_uz": "Va men 'bro nima?' deyishga ulgurmay... tushyapman. Haqiqatan ham tushyapman. Parashyutsiz. Syujetsiz. Faqat kayfiyat va gravitatsiya.",
+        "visual_instruction": "Stickman gets PUSHED out plane door. Arms flailing. Plane gets smaller above. Wind lines everywhere.",
+        "image_type": "SVG",
+        "action": "KICKED",
+        "camera": "WIDE",
+        "sfx": "kick_impact,scream",
+        "keywords": [
+            {
+                "text": "NO PARACHUTE",
+                "atFrame": 80,
+                "color": "red"
+            },
+            {
+                "text": "JUST VIBES",
+                "atFrame": 140,
+                "color": "yellow"
+            }
+        ],
+        "hud_stats": {
+            "hp": 98,
+            "speed_mph": 30,
+            "altitude_ft": 29800
+        }
+    },
+    {
+        "id": "scene_04",
+        "timestamp": "00:17",
+        "startFrame": 510,
+        "endFrame": 690,
+        "dialogue_en": "Now, some of you absolute NERDS are gonna say 'well actually the fall from 30K feet takes about 3 minutes.' Yeah thanks Wikipedia. Real helpful right now.",
+        "dialogue_uz": "Endi ba'zilaringiz, haqiqiy NERDLAR, 'aslida 30K futdan tushish 3 daqiqa davom etadi' deysizlar. Ha, rahmat Vikipediya. Hozir juda foydali.",
+        "visual_instruction": "Stickman falling with annoyed expression. A floating Wikipedia logo drifts past. Text overlay: 'Fun Fact™'",
+        "image_type": "SVG",
+        "action": "FALLING",
+        "camera": "SIDE",
+        "keywords": [
+            {
+                "text": "3 MINUTES",
+                "atFrame": 80,
+                "color": "white"
+            }
+        ],
+        "hud_stats": {
+            "hp": 96,
+            "speed_mph": 65,
+            "altitude_ft": 29200
+        }
+    },
+    {
+        "id": "scene_05",
+        "timestamp": "00:23",
+        "startFrame": 690,
+        "endFrame": 900,
+        "dialogue_en": "But here's the thing nobody tells you — the first 10 seconds? You don't even feel like you're falling. Your brain literally blue-screens.",
+        "dialogue_uz": "Lekin hech kim aytmaydigan narsa — birinchi 10 soniya? Tushayotganingizni sezmaysiz. Miyangiz tom ma'noda ishdan chiqadi.",
+        "visual_instruction": "Stickman floating with blank expression. Windows BSOD effect overlaid on his head. Stars around head.",
+        "image_type": "SVG",
+        "action": "FALLING",
+        "camera": "CLOSEUP",
+        "keywords": [
+            {
+                "text": "BLUE SCREEN",
+                "atFrame": 140,
+                "color": "white"
+            }
+        ],
+        "hud_stats": {
+            "hp": 94,
+            "speed_mph": 90,
+            "altitude_ft": 28500
+        }
+    },
+    {
+        "id": "scene_06",
+        "timestamp": "00:30",
+        "startFrame": 900,
+        "endFrame": 1080,
+        "dialogue_en": "Your inner ear — that little balance sensor — it needs a reference point. Up here? There IS no reference. You're just... existing in the void. Like an NPC who fell off the map.",
+        "dialogue_uz": "Ichki qulog'ingiz — muvozanat sensori — unga tayanch nuqta kerak. Bu yerda? Tayanch nuqta YO'Q. Siz shunchaki... bo'shlikda mavjudsiz. Xaritadan tushib ketgan NPC kabi.",
+        "visual_instruction": "Split screen: left shows inner ear diagram (rough MS Paint), right shows stickman floating in empty blue void.",
+        "image_type": "SVG",
+        "action": "FALLING",
+        "camera": "POV_DOWN",
+        "keywords": [
+            {
+                "text": "NPC MOMENT",
+                "atFrame": 130,
+                "color": "yellow"
+            }
+        ],
+        "hud_stats": {
+            "hp": 92,
+            "speed_mph": 110,
+            "altitude_ft": 27800
+        }
+    },
+    {
+        "id": "scene_07",
+        "timestamp": "00:36",
+        "startFrame": 1080,
+        "endFrame": 1350,
+        "dialogue_en": "At 30,000 feet, the temperature outside is negative 50 degrees Celsius. That's colder than your ex's heart. And I'm NOT wearing a jacket.",
+        "dialogue_uz": "30,000 fut balandlikda tashqi harorat minus 50 daraja Selsiy. Bu sobiq sevgilingizning yuragidan ham sovuqroq. Va men kurtka KIYMAGAN.",
+        "visual_instruction": "REAL photo: View from 30,000 feet showing cloud layers and extreme altitude. Frost overlay on screen edges.",
+        "image_type": "REAL",
+        "real_image_url": "https://images.unsplash.com/photo-1534088568595-a066f410bcda?w=1920",
+        "camera": "WIDE",
+        "keywords": [
+            {
+                "text": "-50°C",
+                "atFrame": 50,
+                "color": "white"
+            }
+        ],
+        "hud_stats": {
+            "hp": 88,
+            "speed_mph": 118,
+            "altitude_ft": 27000
+        }
+    },
+    {
+        "id": "scene_08",
+        "timestamp": "00:45",
+        "startFrame": 1350,
+        "endFrame": 1620,
+        "dialogue_en": "And the oxygen up here? It's like 30% of what you get on the ground. Your body starts doing that thing where your brain goes 'aight, I'm shutting down non-essential services.' Vision? Gone. Logic? Nah. You're basically running on 2 braincells and prayers.",
+        "dialogue_uz": "Bu yerdagi kislorod? Bu yerda kislorod 30% kam. Tanangiz miyangiz 'bo'pti, keraksiz xizmatlarni o'chiryapman' degan holatga o'tadi. Ko'rish? Yo'q. Mantiq? Yo'q. Siz 2 ta miya hujayrasi va duolar bilan ishlayapsiz.",
+        "visual_instruction": "Stickman's vision narrows (vignette effect). HUD flickers. Status changes to HYPOXIA. Brain emoji with loading spinner.",
+        "image_type": "SVG",
+        "action": "PANIC",
+        "camera": "CLOSEUP",
+        "sfx": "heartbeat_slow",
+        "keywords": [
+            {
+                "text": "2 BRAINCELLS",
+                "atFrame": 200,
+                "color": "yellow"
+            }
+        ],
+        "hud_stats": {
+            "hp": 82,
+            "speed_mph": 120,
+            "altitude_ft": 26000
+        }
+    },
+    {
+        "id": "scene_09",
+        "timestamp": "00:54",
+        "startFrame": 1620,
+        "endFrame": 1890,
+        "dialogue_en": "This is called HYPOXIA. And it's lowkey the scariest part because you don't even KNOW you're dying. You get euphoric. You start vibing. Your last thought might literally be 'this is fine dot jpeg.'",
+        "dialogue_uz": "Bu GIPOKSIYA deb ataladi. Va eng qo'rqinchli tomoni — o'layotganingizni BILMAYSIZ. Eyforiya boshlaydi. Ruhingiz ko'tariladi. So'nggi fikringiz 'hammasi yaxshi dot jpeg' bo'lishi mumkin.",
+        "visual_instruction": "REAL photo: Hypoxia training chamber with pilot wearing oxygen mask. Medical diagram showing O2 saturation dropping.",
+        "image_type": "REAL",
+        "real_image_url": "https://images.unsplash.com/photo-1559757175-5700dde675bc?w=1920",
+        "camera": "WIDE",
+        "keywords": [
+            {
+                "text": "HYPOXIA",
+                "atFrame": 30,
+                "color": "red"
+            },
+            {
+                "text": "THIS IS FINE",
+                "atFrame": 200,
+                "color": "yellow"
+            }
+        ],
+        "hud_stats": {
+            "hp": 78,
+            "speed_mph": 120,
+            "altitude_ft": 24500
+        }
+    },
+    {
+        "id": "scene_10",
+        "timestamp": "01:03",
+        "startFrame": 1890,
+        "endFrame": 2100,
+        "dialogue_en": "Meanwhile my HP is dropping and my brain is literally going 'lol this is fine' while I'm speedrunning the atmosphere. Skill issue? Maybe. Parachute issue? Definitely.",
+        "dialogue_uz": "Shu orada HP'm tushyapti va miyam 'lol hammasi yaxshi' deyapti, men esa atmosferani speedrun qilyapman. Mahorat muammosi? Balki. Parashyut muammosi? Aniq.",
+        "visual_instruction": "HUD HP bar dropping visibly. Stickman with goofy smile despite falling. Game-style damage numbers floating off.",
+        "image_type": "SVG",
+        "action": "FALLING",
+        "camera": "SIDE",
+        "keywords": [
+            {
+                "text": "SKILL ISSUE",
+                "atFrame": 130,
+                "color": "yellow"
+            }
+        ],
+        "hud_stats": {
+            "hp": 74,
+            "speed_mph": 120,
+            "altitude_ft": 23000
+        }
+    },
+    {
+        "id": "scene_11",
+        "timestamp": "01:10",
+        "startFrame": 2100,
+        "endFrame": 2400,
+        "dialogue_en": "OK SCIENCE TIME. Let's talk about Terminal Velocity. When you fall, gravity pulls you at 9.8 meters per second squared. But air resistance pushes back. At some point, they balance out. For a human in spread-eagle position, that's about 120 miles per hour.",
+        "dialogue_uz": "OK ILMIY VAQT. Terminal Tezlik haqida gaplashaylik. Tushganingizda gravitatsiya sizni sekundiga 9.8 metr tezlatadi. Lekin havo qarshiligi orqaga itaradi. Bir nuqtada ular tenglanadi. Odam uchun bu taxminan soatiga 120 mil.",
+        "visual_instruction": "REAL photo: Skydiver in spread-eagle position from above. Overlay arrows showing gravity down and drag up with force labels.",
+        "image_type": "REAL",
+        "real_image_url": "https://images.unsplash.com/photo-1474623809196-26c1d33457cc?w=1920",
+        "action": "PHYSICS_PRO",
+        "camera": "WIDE",
+        "keywords": [
+            {
+                "text": "TERMINAL VELOCITY",
+                "atFrame": 100,
+                "color": "red"
+            },
+            {
+                "text": "120 MPH",
+                "atFrame": 220,
+                "color": "yellow"
+            }
+        ],
+        "hud_stats": {
+            "hp": 72,
+            "speed_mph": 120,
+            "altitude_ft": 21500
+        }
+    },
+    {
+        "id": "scene_12",
+        "timestamp": "01:20",
+        "startFrame": 2400,
+        "endFrame": 2640,
+        "dialogue_en": "120 mph. That's faster than most cars on a highway. And I'm hitting that speed with my FACE. No windshield. No helmet. Just raw dogging the atmosphere.",
+        "dialogue_uz": "Soatiga 120 mil. Bu avtostradada ko'pchilik mashinalardan tezroq. Va men bu tezlikka YUZIM bilan erishyapman. Oynasiz. Dubulg'asiz. Atmosferani xom holda tuyapman.",
+        "visual_instruction": "Split: Left shows speedometer hitting 120. Right shows stickman's face being comically stretched by wind. Cheeks flapping.",
+        "image_type": "SVG",
+        "action": "FALLING",
+        "camera": "CLOSEUP",
+        "keywords": [
+            {
+                "text": "RAW DOGGING",
+                "atFrame": 160,
+                "color": "yellow"
+            }
+        ],
+        "hud_stats": {
+            "hp": 70,
+            "speed_mph": 120,
+            "altitude_ft": 20000
+        }
+    },
+    {
+        "id": "scene_13",
+        "timestamp": "01:28",
+        "startFrame": 2640,
+        "endFrame": 2880,
+        "dialogue_en": "Fun fact: if you go pencil-dive — head first, arms at your sides — you can hit 180 mph. Speedrunners call this the 'see God any% strat.'",
+        "dialogue_uz": "Qiziq fakt: agar bosh bilan pastga — qo'llar yonda — sho'ng'isangiz, soatiga 180 milga yetishingiz mumkin. Speedrunnerlar buni 'Xudoni ko'rish any% strategiya' deydi.",
+        "visual_instruction": "Stickman demonstrated in two positions: spread (120mph label) vs pencil dive (180mph label). Arrow pointing down faster.",
+        "image_type": "SVG",
+        "action": "PHYSICS_PRO",
+        "camera": "SIDE",
+        "keywords": [
+            {
+                "text": "180 MPH",
+                "atFrame": 80,
+                "color": "red"
+            },
+            {
+                "text": "SEE GOD ANY%",
+                "atFrame": 180,
+                "color": "yellow"
+            }
+        ],
+        "hud_stats": {
+            "hp": 68,
+            "speed_mph": 120,
+            "altitude_ft": 19000
+        }
+    },
+    {
+        "id": "scene_14",
+        "timestamp": "01:36",
+        "startFrame": 2880,
+        "endFrame": 3150,
+        "dialogue_en": "But I'm NOT doing that. I'm spreading out like a flying squirrel because I choose LIFE. Well, I choose to delay death. Same thing?",
+        "dialogue_uz": "Lekin men BUNDAY qilmayman. Men uchuvchi sincap kabi yoyilyapman chunki HAYOTNI tanlayman. To'g'rirog'i, o'limni kechiktiraman. Bir xilmi?",
+        "visual_instruction": "Stickman in spread position next to a badly drawn flying squirrel. Both looking resigned. Question mark floating.",
+        "image_type": "SVG",
+        "action": "FALLING",
+        "camera": "WIDE",
+        "hud_stats": {
+            "hp": 66,
+            "speed_mph": 120,
+            "altitude_ft": 18000
+        }
+    },
+    {
+        "id": "scene_15",
+        "timestamp": "01:45",
+        "startFrame": 3150,
+        "endFrame": 3450,
+        "dialogue_en": "We're passing 18,000 feet. This is where commercial planes start descending. The air is getting thicker. I can actually breathe a little better now. My brain comes back online like a Windows XP boot sequence.",
+        "dialogue_uz": "18,000 futni o'tyapmiz. Bu yerda samolyotlar tushishni boshlaydi. Havo qalinlashyapti. Endi biroz yaxshiroq nafas olaman. Miyam Windows XP yuklash kabi qayta ishga tushyapti.",
+        "visual_instruction": "Altitude meter dropping. Stickman's eyes refocusing. Windows XP startup sound visual (progress bar on forehead).",
+        "image_type": "SVG",
+        "action": "FALLING",
+        "camera": "CLOSEUP",
+        "keywords": [
+            {
+                "text": "BRAIN: ONLINE",
+                "atFrame": 200,
+                "color": "white"
+            }
+        ],
+        "hud_stats": {
+            "hp": 64,
+            "speed_mph": 120,
+            "altitude_ft": 18000
+        }
+    },
+    {
+        "id": "scene_16",
+        "timestamp": "01:55",
+        "startFrame": 3450,
+        "endFrame": 3720,
+        "dialogue_en": "And NOW the panic hits. Because now your brain works again and it immediately calculates: 'We have approximately 2 minutes to live.' Thanks brain. Very cool. Love the energy.",
+        "dialogue_uz": "Va ENDI vahima boshlaydi. Chunki miya qayta ishlaydi va darhol hisoblaydi: 'Yashashimizga taxminan 2 daqiqa qoldi.' Rahmat miya. Juda zo'r. Energiyangni yaxshi ko'raman.",
+        "visual_instruction": "Stickman expression changes to SCARED. Brain popup: '⚠ DEATH ETA: 2:00'. Timer appears. Red alert colors.",
+        "image_type": "SVG",
+        "action": "PANIC",
+        "camera": "CLOSEUP",
+        "keywords": [
+            {
+                "text": "2 MINUTES",
+                "atFrame": 120,
+                "color": "red"
+            }
+        ],
+        "hud_stats": {
+            "hp": 62,
+            "speed_mph": 120,
+            "altitude_ft": 16500
+        }
+    },
+    {
+        "id": "scene_17",
+        "timestamp": "02:04",
+        "startFrame": 3720,
+        "endFrame": 3990,
+        "dialogue_en": "OK but real talk — people have SURVIVED this. No cap. Vesna Vulović, a flight attendant, fell from 33,000 feet in 1972 when her plane literally broke apart mid-air. She survived. With broken bones? Yes. With a story? ABSOLUTELY.",
+        "dialogue_uz": "Lekin jiddiy gaplashamiz — odamlar bundan OMON QOLGAN. Haqiqat. Vesna Vulovich, styuardessa, 1972-yilda samolyoti havoda singanida 33,000 futdan tushdi. Omon qoldi. Singan suyaklar bilan? Ha. Hikoya bilan? ALBATTA.",
+        "visual_instruction": "REAL photo: Black and white photo of Vesna Vulović. Newspaper headline overlay. Altitude comparison graphic: 33K vs 30K.",
+        "image_type": "REAL",
+        "real_image_url": "https://images.unsplash.com/photo-1540962351504-03099e0a754b?w=1920",
+        "camera": "WIDE",
+        "keywords": [
+            {
+                "text": "33,000 FT",
+                "atFrame": 60,
+                "color": "white"
+            },
+            {
+                "text": "SHE SURVIVED",
+                "atFrame": 200,
+                "color": "yellow"
+            }
+        ],
+        "hud_stats": {
+            "hp": 60,
+            "speed_mph": 120,
+            "altitude_ft": 15000
+        }
+    },
+    {
+        "id": "scene_18",
+        "timestamp": "02:13",
+        "startFrame": 3990,
+        "endFrame": 4260,
+        "dialogue_en": "Nicholas Alkemade — RAF gunner in WW2 — fell 18,000 feet with no parachute because his was on FIRE. Landed in snow and pine trees. Walked away with a sprained leg. This man had god-tier RNG.",
+        "dialogue_uz": "Nicholas Alkemade — Ikkinchi jahon urushida RAF otuvchi — parashyuti YONAYOTGANLIGI uchun 18,000 futdan tushdi. Qor va qarag'aylarga tushdi. Burgan oyoq bilan ketdi. Bu odamning RNG'si xudo darajasida edi.",
+        "visual_instruction": "REAL photo: WW2 bomber aircraft. Snow-covered pine forest below. Survival diagram showing snow + trees = deceleration.",
+        "image_type": "REAL",
+        "real_image_url": "https://images.unsplash.com/photo-1457369804613-52c61a468e7d?w=1920",
+        "camera": "WIDE",
+        "keywords": [
+            {
+                "text": "GOD-TIER RNG",
+                "atFrame": 180,
+                "color": "yellow"
+            }
+        ],
+        "hud_stats": {
+            "hp": 58,
+            "speed_mph": 120,
+            "altitude_ft": 13500
+        }
+    },
+    {
+        "id": "scene_19",
+        "timestamp": "02:22",
+        "startFrame": 4260,
+        "endFrame": 4500,
+        "dialogue_en": "So the question isn't 'will I die' — it's 'what do I land ON.' This is where the speedrun turns into a strategy game. Let's break down your options.",
+        "dialogue_uz": "Demak savol 'o'lamanmi' emas — 'NIMAGA tushamanmi.' Speedrun bu yerda strategik o'yinga aylanadi. Variantlarni ko'rib chiqamiz.",
+        "visual_instruction": "Screen becomes a strategy game menu. Options listed: Concrete (-100HP), Water (-95HP), Trees (-50HP), Snow (-30HP), Swamp (-40HP). Stickman studying them.",
+        "image_type": "SVG",
+        "action": "PHYSICS_PRO",
+        "camera": "WIDE",
+        "keywords": [
+            {
+                "text": "STRATEGY TIME",
+                "atFrame": 40,
+                "color": "white"
+            }
+        ],
+        "hud_stats": {
+            "hp": 56,
+            "speed_mph": 120,
+            "altitude_ft": 12000
+        }
+    },
+    {
+        "id": "scene_20",
+        "timestamp": "02:30",
+        "startFrame": 4500,
+        "endFrame": 4770,
+        "dialogue_en": "Option 1: CONCRETE. That's a hard no. Literally. Impact at 120 mph on concrete means you decelerate in about 0.002 seconds. The G-force? Over 1,000 G's. Your organs don't just stop — they LIQUIFY.",
+        "dialogue_uz": "1-variant: BETON. Bu qat'iy yo'q. To'g'ridan-to'g'ri. 120 mil tezlikda betonga urilish 0.002 soniyada to'xtashni anglatadi. G-kuchi? 1000 G dan ortiq. A'zolaringiz to'xtamaydi — ular SUYUQLANADI.",
+        "visual_instruction": "REAL photo: Close-up of concrete surface texture. Physics overlay: deceleration = v/t = 53/0.002 = 26,500 m/s². Force diagram.",
+        "image_type": "REAL",
+        "real_image_url": "https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=1920",
+        "camera": "CLOSEUP",
+        "keywords": [
+            {
+                "text": "1,000 G's",
+                "atFrame": 160,
+                "color": "red"
+            },
+            {
+                "text": "LIQUIFY",
+                "atFrame": 230,
+                "color": "red"
+            }
+        ],
+        "hud_stats": {
+            "hp": 54,
+            "speed_mph": 120,
+            "altitude_ft": 11000
+        }
+    },
+    {
+        "id": "scene_21",
+        "timestamp": "02:39",
+        "startFrame": 4770,
+        "endFrame": 5010,
+        "dialogue_en": "Option 2: WATER. 'But water is soft!' NO IT'S NOT. At 120 mph, water has the surface tension of CONCRETE. You'd literally belly-flop into a brick wall. Water is a LIAR.",
+        "dialogue_uz": "2-variant: SUV. 'Lekin suv yumshoq-ku!' YO'Q, YUMSHOQ EMAS. 120 mil tezlikda suvning sirt tarangligi BETON kabidir. Siz g'isht devorga qorin bilan urilasiz. Suv YOLG'ONCHI.",
+        "visual_instruction": "REAL photo: Ocean surface from above. Then MS Paint diagram showing water surface tension = concrete at high speed. Splash vs splat comparison.",
+        "image_type": "REAL",
+        "real_image_url": "https://images.unsplash.com/photo-1505118380757-91f5f5632de0?w=1920",
+        "camera": "SIDE",
+        "keywords": [
+            {
+                "text": "WATER IS A LIAR",
+                "atFrame": 180,
+                "color": "red"
+            }
+        ],
+        "hud_stats": {
+            "hp": 52,
+            "speed_mph": 120,
+            "altitude_ft": 10000
+        }
+    },
+    {
+        "id": "scene_22",
+        "timestamp": "02:47",
+        "startFrame": 5010,
+        "endFrame": 5250,
+        "dialogue_en": "Option 3: TREES. Now we're talking. Dense forest acts like nature's airbag. Each branch you hit slows you down a little. Pine trees are S-tier. Hardwood? Eh, B-tier. Still better than concrete.",
+        "dialogue_uz": "3-variant: DARAXTLAR. Mana endi gaplashyapmiz. Qalin o'rmon tabiatning xavfsizlik yostig'i. Har bir shox sizni biroz sekinlashtiradi. Qarag'ay S-darajali. Qattiq yog'och? B-darajali. Baribir betondan yaxshi.",
+        "visual_instruction": "REAL photo: Dense pine forest canopy from above. Tier list graphic: Pine=S, Jungle=A, Hardwood=B, Dead trees=D.",
+        "image_type": "REAL",
+        "real_image_url": "https://images.unsplash.com/photo-1448375240586-882707db888b?w=1920",
+        "camera": "WIDE",
+        "keywords": [
+            {
+                "text": "S-TIER",
+                "atFrame": 130,
+                "color": "yellow"
+            }
+        ],
+        "hud_stats": {
+            "hp": 50,
+            "speed_mph": 120,
+            "altitude_ft": 9000
+        }
+    },
+    {
+        "id": "scene_23",
+        "timestamp": "02:55",
+        "startFrame": 5250,
+        "endFrame": 5490,
+        "dialogue_en": "Option 4: SNOW. The absolute GOAT. Deep powder snow can extend your deceleration to almost a full second. That drops the G-force from 1,000 to about 50. Survivable? Maybe. Painful? ABSOLUTELY.",
+        "dialogue_uz": "4-variant: QOR. Mutlaq GOAT. Chuqur qor sekinlashishni deyarli bir soniyaga cho'zadi. G-kuchi 1000 dan 50 ga tushadi. Omon qolish mumkinmi? Balki. Og'riqli? ALBATTA.",
+        "visual_instruction": "REAL photo: Deep powder snow on mountainside. Physics comparison: concrete=0.002s vs snow=0.5s deceleration time. Bar chart of G-forces.",
+        "image_type": "REAL",
+        "real_image_url": "https://images.unsplash.com/photo-1491002052546-bf38f186af56?w=1920",
+        "camera": "WIDE",
+        "keywords": [
+            {
+                "text": "GOAT",
+                "atFrame": 30,
+                "color": "yellow"
+            },
+            {
+                "text": "50 G's",
+                "atFrame": 180,
+                "color": "white"
+            }
+        ],
+        "hud_stats": {
+            "hp": 48,
+            "speed_mph": 120,
+            "altitude_ft": 8000
+        }
+    },
+    {
+        "id": "scene_24",
+        "timestamp": "03:03",
+        "startFrame": 5490,
+        "endFrame": 5700,
+        "dialogue_en": "So my survival tier list is clear. But I'm at 8,000 feet and I see... a city below me. That's a GG right there. Unless...",
+        "dialogue_uz": "Demak omon qolish ro'yxatim aniq. Lekin men 8000 futdaman va pastda... shahar ko'ryapman. Bu GG. Agar...",
+        "visual_instruction": "Stickman looking down at a badly drawn city. Tier list fading out. Dramatic zoom to city below. Ellipsis text.",
+        "image_type": "SVG",
+        "action": "FALLING",
+        "camera": "POV_DOWN",
+        "keywords": [
+            {
+                "text": "GG",
+                "atFrame": 140,
+                "color": "red"
+            }
+        ],
+        "hud_stats": {
+            "hp": 46,
+            "speed_mph": 120,
+            "altitude_ft": 8000
+        }
+    },
+    {
+        "id": "scene_25",
+        "timestamp": "03:10",
+        "startFrame": 5700,
+        "endFrame": 5970,
+        "dialogue_en": "Unless I can steer. And yes, you CAN steer when you're falling. Your body is basically a wing. Tilt your hands slightly and you can move horizontally at up to 40 mph. That's enough to aim for a park instead of a parking lot.",
+        "dialogue_uz": "Agar boshqara olsam. Va ha, tushayotganda boshqarish MUMKIN. Tanangiz qanot. Qo'llaringizni biroz qiysangiz, gorizontal bo'yicha soatiga 40 milgacha harakatlanasiz. Bu avtoturargoh o'rniga parkka nishon olish uchun yetarli.",
+        "visual_instruction": "Stickman in skydiving position with tilt arrows. Trajectory line curving from city center toward a green park. Top-down view.",
+        "image_type": "SVG",
+        "action": "PHYSICS_PRO",
+        "camera": "WIDE",
+        "keywords": [
+            {
+                "text": "40 MPH STEER",
+                "atFrame": 180,
+                "color": "white"
+            }
+        ],
+        "hud_stats": {
+            "hp": 44,
+            "speed_mph": 120,
+            "altitude_ft": 7000
+        }
+    },
+    {
+        "id": "scene_26",
+        "timestamp": "03:19",
+        "startFrame": 5970,
+        "endFrame": 6210,
+        "dialogue_en": "Pro tip from people who actually study this insanity: you want to aim for the SOFTEST thing you can find at the SHALLOWEST angle possible. Think of it like skipping a stone on water, except you're the stone and the water is a hillside.",
+        "dialogue_uz": "Bu jinnilikni o'rganuvchi odamlardan maslahat: IMKON QADAR YUMSHOQ narsaga va IMKON QADAR SAYOZ burchakda nishon oling. Buni tosh suvda sakrashga o'xshating, faqat siz toshsiz va suv — tepalik.",
+        "visual_instruction": "REAL photo: Grassy hillside slope. Diagram overlay showing angle of impact — steep (bad) vs shallow/glancing (good). Force vectors.",
+        "image_type": "REAL",
+        "real_image_url": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1920",
+        "camera": "SIDE",
+        "hud_stats": {
+            "hp": 42,
+            "speed_mph": 120,
+            "altitude_ft": 6000
+        }
+    },
+    {
+        "id": "scene_27",
+        "timestamp": "03:27",
+        "startFrame": 6210,
+        "endFrame": 6450,
+        "dialogue_en": "5,000 feet. I can see individual buildings now. Cars. People walking their dogs who are about to have the WORST day of their life when they see me incoming like a human meteorite.",
+        "dialogue_uz": "5,000 fut. Endi alohida binolarni ko'ryapman. Mashinalar. Itlarini sayr qildirgan odamlar — ular meni inson meteoriti kabi ko'rishsa eng YOMON kunlari bo'ladi.",
+        "visual_instruction": "Stickman POV looking down — MS Paint city getting closer. Tiny stick people below looking up. One walking a stick dog.",
+        "image_type": "SVG",
+        "action": "PANIC",
+        "camera": "POV_DOWN",
+        "keywords": [
+            {
+                "text": "HUMAN METEORITE",
+                "atFrame": 150,
+                "color": "red"
+            }
+        ],
+        "hud_stats": {
+            "hp": 40,
+            "speed_mph": 120,
+            "altitude_ft": 5000
+        }
+    },
+    {
+        "id": "scene_28",
+        "timestamp": "03:35",
+        "startFrame": 6450,
+        "endFrame": 6690,
+        "dialogue_en": "The wind at this speed is no joke. 120 mph wind is like standing behind a jet engine. You can't open your eyes without them getting pushed into your skull. You can't breathe normally — you have to turn your head sideways and take air from the slipstream.",
+        "dialogue_uz": "Bu tezlikdagi shamol hazil emas. 120 mil shamol reaktiv dvigatel orqasida turish kabi. Ko'zlaringizni ocholmaysiz — ular boshingiz ichiga itariladi. Normal nafas ololmaysiz — boshingizni yon tomonga burib havoni olasiz.",
+        "visual_instruction": "REAL photo: Wind tunnel testing extreme wind speed. Face deformation at high speed reference. Stickman overlay trying to breathe sideways.",
+        "image_type": "REAL",
+        "real_image_url": "https://images.unsplash.com/photo-1527482797697-8795b05a13fe?w=1920",
+        "camera": "CLOSEUP",
+        "hud_stats": {
+            "hp": 38,
+            "speed_mph": 120,
+            "altitude_ft": 4000
+        }
+    },
+    {
+        "id": "scene_29",
+        "timestamp": "03:43",
+        "startFrame": 6690,
+        "endFrame": 6900,
+        "dialogue_en": "3,000 feet. This is when most skydivers pull their chute. They have a parachute though. I have regrets and a grudge against a cat.",
+        "dialogue_uz": "3,000 fut. Ko'pchilik parashyutchilar bu yerda parashyutni ochadi. Ularning parashyuti bor. Menda esa pushaymonlik va mushukka nisbatan g'azab bor.",
+        "visual_instruction": "Split: normal skydiver pulling chute vs our stickman with nothing. Stickman looks at camera. Shrug emoji.",
+        "image_type": "SVG",
+        "action": "FALLING",
+        "camera": "SIDE",
+        "keywords": [
+            {
+                "text": "NO CHUTE",
+                "atFrame": 100,
+                "color": "red"
+            }
+        ],
+        "hud_stats": {
+            "hp": 35,
+            "speed_mph": 120,
+            "altitude_ft": 3000
+        }
+    },
+    {
+        "id": "scene_30",
+        "timestamp": "03:50",
+        "startFrame": 6900,
+        "endFrame": 7200,
+        "dialogue_en": "Now here's where it gets real. I've picked my landing zone — a steep, muddy hillside near a river. Not perfect, but it's the best I've got. The strategy: I'm going to try the 'PLF' — Parachute Landing Fall. Except without the parachute part. We're improvising.",
+        "dialogue_uz": "Mana endi haqiqiy qismga o'tamiz. Qo'nish zonasini tanladim — daryo yonidagi tik, loy tepalik. Ideal emas, lekin eng yaxshi variant. Strategiya: 'PLF' — Parashyut bilan qo'nish usuli. Faqat parashyutsiz. Improvizatsiya qilyapmiz.",
+        "visual_instruction": "Tactical overview — MS Paint map showing river, hillside, city. X marks the landing zone. Stickman with determined face.",
+        "image_type": "SVG",
+        "action": "PHYSICS_PRO",
+        "camera": "WIDE",
+        "keywords": [
+            {
+                "text": "IMPROVISING",
+                "atFrame": 200,
+                "color": "yellow"
+            }
+        ],
+        "hud_stats": {
+            "hp": 32,
+            "speed_mph": 120,
+            "altitude_ft": 2500
+        }
+    },
+    {
+        "id": "scene_31",
+        "timestamp": "04:00",
+        "startFrame": 7200,
+        "endFrame": 7470,
+        "dialogue_en": "PLF means you hit FEET FIRST at an angle, then roll — feet, calves, thighs, back, shoulders — distributing the impact across your whole body over the longest time possible. It's designed for 15 mph landings though. Not 120. We're a LITTLE outside the spec sheet here.",
+        "dialogue_uz": "PLF degani burchak ostida OYOQ bilan urasiz, keyin aylanasiz — oyoq, boldirlar, sonlar, orqa, yelkalar — zarbani butun tanaga eng uzoq vaqt mobaynida taqsimlaysiz. Bu 15 mil tezlik uchun mo'ljallangan. 120 emas. Biz spetsifikatsiyadan biroz CHIQYAPMIZ.",
+        "visual_instruction": "PLF technique diagram — stickman rolling sequence: feet→calves→thighs→back→shoulders. Red text: 'DESIGNED FOR 15 MPH' crossed out, '120 MPH' written next.",
+        "image_type": "SVG",
+        "action": "PHYSICS_PRO",
+        "camera": "SIDE",
+        "hud_stats": {
+            "hp": 30,
+            "speed_mph": 120,
+            "altitude_ft": 2000
+        }
+    },
+    {
+        "id": "scene_32",
+        "timestamp": "04:09",
+        "startFrame": 7470,
+        "endFrame": 7710,
+        "dialogue_en": "1,000 feet. I've got about 6 seconds left. Six. Seconds. That's shorter than a TikTok. My entire life is about to be decided in less time than it takes to microwave a Hot Pocket.",
+        "dialogue_uz": "1,000 fut. Taxminan 6 soniyam qoldi. Olti. Soniya. Bu TikTokdan qisqaroq. Butun hayotim Hot Pocket isitishdan kamroq vaqtda hal bo'ladi.",
+        "visual_instruction": "COUNTDOWN TIMER: 6...5...4... Giant numbers. Stickman in brace position. Everything shaking. HUD flashing red.",
+        "image_type": "SVG",
+        "action": "PANIC",
+        "camera": "CLOSEUP",
+        "sfx": "countdown_beep",
+        "keywords": [
+            {
+                "text": "6 SECONDS",
+                "atFrame": 30,
+                "color": "red"
+            }
+        ],
+        "hud_stats": {
+            "hp": 25,
+            "speed_mph": 120,
+            "altitude_ft": 1000
+        }
+    },
+    {
+        "id": "scene_33",
+        "timestamp": "04:17",
+        "startFrame": 7710,
+        "endFrame": 7920,
+        "dialogue_en": "500 feet. I can see the grass. Individual blades of grass. Time slows down — not in a cool way, in a 'your brain is dumping every chemical it has because this might be the end' way. Adrenaline. Cortisol. The full cocktail.",
+        "dialogue_uz": "500 fut. O'tni ko'ryapman. Alohida o't barglarini. Vaqt sekinlashadi — zo'r tarzda emas, 'miyangiz barcha kimyoviy moddalarni chiqaryapti chunki bu oxiri bo'lishi mumkin' tarzda. Adrenalin. Kortizol. To'liq kokteyl.",
+        "visual_instruction": "Slow-motion effect. Ground rushing up. Stickman's eyes wide. Chemical formulas floating: C₉H₁₃NO₃ (adrenaline). HUD going haywire.",
+        "image_type": "SVG",
+        "action": "PANIC",
+        "camera": "POV_DOWN",
+        "sfx": "heartbeat_fast",
+        "keywords": [
+            {
+                "text": "ADRENALINE",
+                "atFrame": 130,
+                "color": "red"
+            }
+        ],
+        "hud_stats": {
+            "hp": 20,
+            "speed_mph": 118,
+            "altitude_ft": 500
+        }
+    },
+    {
+        "id": "scene_34",
+        "timestamp": "04:24",
+        "startFrame": 7920,
+        "endFrame": 8100,
+        "dialogue_en": "100 feet. I angle my body. Feet first. Knees slightly bent. Arms crossed over my chest. I'm aiming for the slope. This is it. This is the play.",
+        "dialogue_uz": "100 fut. Tanamni burchak ostiga qo'yyapman. Oyoqlar birinchi. Tizzalar biroz bukik. Qo'llar ko'kragimda. Tepalikka nishon olyapman. Mana shu. Mana shu o'yin.",
+        "visual_instruction": "Final brace position diagram. Stickman perfectly angled at 30° toward hillside. Trajectory line. Everything red and intense.",
+        "image_type": "SVG",
+        "action": "FALLING",
+        "camera": "SIDE",
+        "sfx": "wind_roar",
+        "keywords": [
+            {
+                "text": "THE PLAY",
+                "atFrame": 100,
+                "color": "yellow"
+            }
+        ],
+        "hud_stats": {
+            "hp": 15,
+            "speed_mph": 115,
+            "altitude_ft": 100
+        }
+    },
+    {
+        "id": "scene_35",
+        "timestamp": "04:30",
+        "startFrame": 8100,
+        "endFrame": 8250,
+        "dialogue_en": "IMPACT.",
+        "dialogue_uz": "ZARBA.",
+        "visual_instruction": "FULL WHITE SCREEN FLASH. Massive shake effect. Crack sound visual. All HUD elements scatter and glitch.",
+        "image_type": "SVG",
+        "action": "SPLAT",
+        "camera": "WIDE",
+        "sfx": "impact_crash,bone_crack",
+        "keywords": [
+            {
+                "text": "IMPACT",
+                "atFrame": 10,
+                "color": "red"
+            }
+        ],
+        "hud_stats": {
+            "hp": 3,
+            "speed_mph": 0,
+            "altitude_ft": 0
+        }
+    },
+    {
+        "id": "scene_36",
+        "timestamp": "04:35",
+        "startFrame": 8250,
+        "endFrame": 8550,
+        "dialogue_en": "...",
+        "dialogue_uz": "...",
+        "visual_instruction": "Black screen. Silence. 3 full seconds. Then a heartbeat sound visualized as a pulse line. Beep... beep... beep...",
+        "image_type": "SVG",
+        "action": "SPLAT",
+        "camera": "WIDE",
+        "sfx": "silence,heartbeat_slow",
+        "hud_stats": {
+            "hp": 1,
+            "speed_mph": 0,
+            "altitude_ft": 0
+        }
+    },
+    {
+        "id": "scene_37",
+        "timestamp": "04:45",
+        "startFrame": 8550,
+        "endFrame": 8850,
+        "dialogue_en": "I'm... alive? HOW am I alive? Everything hurts. Both legs: shattered. Ribs: broken. Spine: questionable. But my heart is beating. My brain is working. I'm ALIVE.",
+        "dialogue_uz": "Men... tirикmanmi? QANDAY tirikman? Hammasi og'riydi. Ikkala oyoq: singan. Qovurg'alar: singan. Umurtqa: savol ostida. Lekin yuragim uryapti. Miyam ishlayapti. TIRIKMAN.",
+        "visual_instruction": "Stickman lying in mud crater on hillside. Body parts at wrong angles. But eyes open. HP bar: 1 HP glowing red. Status: ALIVE.",
+        "image_type": "SVG",
+        "action": "SPLAT",
+        "camera": "CLOSEUP",
+        "keywords": [
+            {
+                "text": "I'M ALIVE",
+                "atFrame": 200,
+                "color": "yellow"
+            }
+        ],
+        "hud_stats": {
+            "hp": 1,
+            "speed_mph": 0,
+            "altitude_ft": 0
+        }
+    },
+    {
+        "id": "scene_38",
+        "timestamp": "04:55",
+        "startFrame": 8850,
+        "endFrame": 9150,
+        "dialogue_en": "The hillside saved me. The mud, the angle, the slope — it stretched my deceleration from 0.002 seconds to almost 0.3 seconds. That dropped the G-force from 1,000 to about 170. Still insane. But survivable. Barely.",
+        "dialogue_uz": "Tepalik meni qutqardi. Loy, burchak, qiyalik — sekinlashishni 0.002 soniyadan deyarli 0.3 soniyaga cho'zdi. G-kuchi 1000 dan 170 ga tushdi. Hali ham aqldan ozgan. Lekin omon qolish mumkin. Zo'rg'a.",
+        "visual_instruction": "REAL photo: Steep muddy hillside. Physics overlay comparing flat impact (0.002s) vs slope impact (0.3s). G-force comparison bar chart.",
+        "image_type": "REAL",
+        "real_image_url": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1920",
+        "camera": "WIDE",
+        "keywords": [
+            {
+                "text": "170 G's",
+                "atFrame": 180,
+                "color": "white"
+            }
+        ],
+        "hud_stats": {
+            "hp": 1,
+            "speed_mph": 0,
+            "altitude_ft": 0
+        }
+    },
+    {
+        "id": "scene_39",
+        "timestamp": "05:05",
+        "startFrame": 9150,
+        "endFrame": 9450,
+        "dialogue_en": "Doctors later told me I broke 27 bones. TWENTY-SEVEN. That's more bones than most people can even NAME. I set a personal record that day. Not the kind you celebrate, but still.",
+        "dialogue_uz": "Keyinroq shifokorlar 27 ta suyak singanimni aytdi. YIGIRMA YETTI. Bu ko'pchilik odam NOMLAP bera oladigan suyaklardan ko'proq. O'sha kuni shaxsiy rekord o'rnatdim. Nishonlanmaydigan turdagi, lekin baribir.",
+        "visual_instruction": "X-ray style stickman with 27 red highlighted break points. Counter: 27/206 BONES BROKEN. Achievement unlocked popup.",
+        "image_type": "SVG",
+        "action": "SPLAT",
+        "camera": "WIDE",
+        "keywords": [
+            {
+                "text": "27 BONES",
+                "atFrame": 60,
+                "color": "red"
+            }
+        ],
+        "hud_stats": {
+            "hp": 1,
+            "speed_mph": 0,
+            "altitude_ft": 0
+        }
+    },
+    {
+        "id": "scene_40",
+        "timestamp": "05:15",
+        "startFrame": 9450,
+        "endFrame": 9720,
+        "dialogue_en": "But here's what's actually insane — the human body is ridiculously durable when it wants to be. Your bones can absorb massive energy. Your organs are suspended in fluid that cushions impact. Your body was DESIGNED to take hits. Just... not usually from terminal velocity.",
+        "dialogue_uz": "Lekin haqiqatan ham aqldan ozgan narsa — inson tanasi xohlasa juda chidamli. Suyaklaringiz katta energiyani yutadi. A'zolaringiz zarba yutuvchi suyuqlikda osilgan. Tanangiz zarba qabul qilish uchun YARATILGAN. Faqat... odatda terminal tezlikdan emas.",
+        "visual_instruction": "REAL photo: Medical anatomy showing skeletal system resilience. Bone cross-section showing honeycomb structure. Organ suspension diagram.",
+        "image_type": "REAL",
+        "real_image_url": "https://images.unsplash.com/photo-1530497610245-94d3c16cda28?w=1920",
+        "camera": "CLOSEUP",
+        "hud_stats": {
+            "hp": 2,
+            "speed_mph": 0,
+            "altitude_ft": 0
+        }
+    },
+    {
+        "id": "scene_41",
+        "timestamp": "05:24",
+        "startFrame": 9720,
+        "endFrame": 9990,
+        "dialogue_en": "6 months later. I'm in a wheelchair. I've had 14 surgeries. I've got more metal in my body than a Tesla. But I can move. I can think. And I remember EXACTLY who pushed me.",
+        "dialogue_uz": "6 oy keyin. Nogironlar aravachasidaman. 14 ta operatsiya bo'ldi. Tanamdagi metall Tesladan ko'proq. Lekin harakat qila olaman. Fikr yurita olaman. Va meni kim itarganini ANIQ eslayman.",
+        "visual_instruction": "Stickman in wheelchair. Metal plates visible on limbs (drawn as patches). Calendar shows '6 MONTHS LATER'. Eyes narrowing with anger.",
+        "image_type": "SVG",
+        "action": "IDLE",
+        "camera": "CLOSEUP",
+        "keywords": [
+            {
+                "text": "6 MONTHS",
+                "atFrame": 100,
+                "color": "white"
+            }
+        ],
+        "hud_stats": {
+            "hp": 15,
+            "speed_mph": 0,
+            "altitude_ft": 0
+        }
+    },
+    {
+        "id": "scene_42",
+        "timestamp": "05:33",
+        "startFrame": 9990,
+        "endFrame": 10260,
+        "dialogue_en": "You know what 6 months of physical therapy gives you? Time. Time to think. Time to plan. And time to realize... revenge is a dish best served from 30,000 feet.",
+        "dialogue_uz": "6 oylik jismoniy terapiya nima beradi bilasizmi? Vaqt. O'ylash uchun vaqt. Reja tuzish uchun vaqt. Va tushunish uchun vaqt... qasos 30,000 futdan eng yaxshi keladi.",
+        "visual_instruction": "Dark tone shift. Stickman's eye glints red. Montage: physical therapy scenes, studying parachute manuals, buying plane tickets. Dark music visualization.",
+        "image_type": "SVG",
+        "action": "IDLE",
+        "camera": "CLOSEUP",
+        "keywords": [
+            {
+                "text": "REVENGE",
+                "atFrame": 180,
+                "color": "red"
+            }
+        ],
+        "hud_stats": {
+            "hp": 30,
+            "speed_mph": 0,
+            "altitude_ft": 0
+        }
+    },
+    {
+        "id": "scene_43",
+        "timestamp": "05:42",
+        "startFrame": 10260,
+        "endFrame": 10500,
+        "dialogue_en": "And that CAT? That cat is living in a penthouse apartment eating gourmet tuna while I'm eating hospital Jell-O through a straw. That cat took EVERYTHING from me.",
+        "dialogue_uz": "Va o'sha MUSHUK? O'sha mushuk pentxausda gurme tunets yeyapti, men esa kasalxonada jeleni naycha bilan ichyapman. O'sha mushuk mendan HAMMASINI oldi.",
+        "visual_instruction": "Split screen: cat lounging in luxury apartment (badly drawn but clear) vs stickman in hospital bed with Jell-O. Dramatic comparison.",
+        "image_type": "SVG",
+        "action": "IDLE",
+        "camera": "SIDE",
+        "keywords": [
+            {
+                "text": "THAT CAT",
+                "atFrame": 80,
+                "color": "yellow"
+            }
+        ],
+        "hud_stats": {
+            "hp": 35,
+            "speed_mph": 0,
+            "altitude_ft": 0
+        }
+    },
+    {
+        "id": "scene_44",
+        "timestamp": "05:50",
+        "startFrame": 10500,
+        "endFrame": 10710,
+        "dialogue_en": "So here's what's going to happen in Part 2. I got a plane ticket. I got a parachute — THIS time. And I've been training. My boy thinks we're cool? We are NOT cool. We are about as cool as the surface of the sun.",
+        "dialogue_uz": "Demak 2-qismda nima bo'ladi. Samolyot chipta oldim. Parashyut oldim — BU safar. Va mashq qildim. Do'stim hammasi yaxshi deb o'ylayaptimi? Yaxshi EMAS. Biz quyosh yuzasi kabi sovuqmiz.",
+        "visual_instruction": "Stickman standing strong. Behind him: plane ticket, parachute, training montage. Evil grin. Text: 'TO BE CONTINUED...'",
+        "image_type": "SVG",
+        "action": "IDLE",
+        "camera": "WIDE",
+        "keywords": [
+            {
+                "text": "PART 2",
+                "atFrame": 120,
+                "color": "red"
+            }
+        ],
+        "hud_stats": {
+            "hp": 50,
+            "speed_mph": 0,
+            "altitude_ft": 0
+        }
+    },
+    {
+        "id": "scene_45",
+        "timestamp": "05:57",
+        "startFrame": 10710,
+        "endFrame": 10890,
+        "dialogue_en": "If you want to see what happens next... you KNOW what to do. Smash that subscribe button harder than I smashed into that hillside. Like this video like your LIFE depends on it. Because in Part 2... somebody else is falling. And this time? I packed a camera.",
+        "dialogue_uz": "Keyingi qismni ko'rmoqchi bo'lsangiz... nima qilishni BILASIZ. Obuna tugmasini men tepalikka urilgandan KO'PROQ bosing. Bu videoni HAYOTINGIZ UNDAN bog'liqday layk qiling. Chunki 2-qismda... boshqa birov tushadi. Va bu safar? Kamera oldim.",
+        "visual_instruction": "Subscribe button animation (MS Paint style). Like button animates. Stickman winks at camera. Fade to black. End card with 'PART 2 COMING SOON'.",
+        "image_type": "SVG",
+        "action": "IDLE",
+        "camera": "CLOSEUP",
+        "keywords": [
+            {
+                "text": "SUBSCRIBE",
+                "atFrame": 50,
+                "color": "red"
+            }
+        ],
+        "hud_stats": {
+            "hp": 50,
+            "speed_mph": 0,
+            "altitude_ft": 0
+        }
+    }
+]
